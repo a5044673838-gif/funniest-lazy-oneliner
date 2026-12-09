@@ -8,7 +8,7 @@ Stdlib only.
 import os
 import sys
 
-ENTRY = "I set my alarm for 5 a.m. so I can lie awake resenting the idiot who set it — me."
+ENTRY = "I set my alarm for 5 a.m. so I can lie awake resenting the idiot who set it \u2014 me."
 
 
 def main() -> int:
